@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<title>Distance panel · Layout test</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#111d29;color:#eef5ed;font:600 15px Arial,sans-serif}
+main{width:520px;height:240px;position:relative;overflow:hidden;background:linear-gradient(112deg,#122431,#172c37)}
+main:after{content:"";position:absolute;inset:16px;border:1px dashed #75a79577}
+header{position:absolute;top:37px;left:36px;letter-spacing:2px;font-size:12px;color:#9debc9}
+svg{position:absolute;left:0;bottom:0}
+strong{position:absolute;top:72px;left:34px;font:700 44px/52px Arial;letter-spacing:-2px}
+small{font:16px Arial;letter-spacing:0;color:#bdd0db}
+button{position:absolute;top:76px;left:364px;color:#122432;border:0;border-radius:8px;width:120px;height:44px;background:#91ebbd;font:bold 16px Arial}
+:target button{left:396px}
+</style>
+<main id="shift">
+<svg width="520" height="104" viewBox="0 0 520 104" aria-label="Elevation trace">
+<defs><linearGradient id="shade" x2="0" y2="1"><stop stop-color="#58c5a3" stop-opacity=".35"/><stop offset="1" stop-color="#58c5a3" stop-opacity="0"/></linearGradient></defs>
+<path d="M0 81 L44 70 73 73 116 49 134 55 183 20 231 49 268 39 289 51 348 28 373 39 408 20 447 25 474 7 520 20 V104 H0Z" fill="url(#shade)" stroke="#7ae2bc" stroke-width="2"/>
+<circle cx="183" cy="20" r="5" fill="#a2f6d4"/>
+</svg>
+<header>ROUTE 04 &nbsp; / &nbsp; DISTANCE</header><strong>18.42 <small>km</small></strong>
+<button>Resume</button>
+</main>
+</html>
